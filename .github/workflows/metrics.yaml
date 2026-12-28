@@ -18,7 +18,7 @@ jobs:
         run: pip3 install PyYAML
       - name: Generate metrics
         env:
-          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 gen.py -u namnkahn1607 -os stats.svg -oa activity.svg
       - name: Commit and (force) push changes
