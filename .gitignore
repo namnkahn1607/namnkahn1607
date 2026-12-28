@@ -1,2 +1,2 @@
-.cache/
-.vscode/
+.cache
+.ruff_cache
